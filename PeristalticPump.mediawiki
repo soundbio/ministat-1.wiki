@@ -1,0 +1,3 @@
+Small dosing pumps
+
+[[Image:"https://github.com/hivebio/ministat-1/blob/master/Docs/Images/pump_sensor.jpg"]]
