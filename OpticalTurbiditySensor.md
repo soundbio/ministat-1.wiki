@@ -1,6 +1,7 @@
 ## LED + photodiode system development
 
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
+[I'm a relative reference to a repository file](../blob/master/Docs/Images/sensor_drilledBlock.jpg)
+
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_drilledBlock.jpg | height=300px]]
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_3Dprinted.jpg | height=500px]]
