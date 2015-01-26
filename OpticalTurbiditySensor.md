@@ -1,7 +1,5 @@
 ## LED + photodiode system development
 
-<img src="../raw/master/Docs/Images/sensor_drilledBlock.jpg" height="300" />
-
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_drilledBlock.jpg | height=300px]]
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_3Dprinted.jpg | height=500px]]
