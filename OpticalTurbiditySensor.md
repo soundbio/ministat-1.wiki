@@ -1,5 +1,6 @@
 ## LED + photodiode system development
 
+[I'm a relative reference to a repository file](../blob/master/LICENSE)
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_drilledBlock.jpg | height=300px]]
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_3Dprinted.jpg | height=500px]]
@@ -20,4 +21,3 @@ Other components (most of these we have a few parts on hand)
   Flat face photodiode 5mm | Advanced Photonix PDB-C139 | [Digikey PDB-C139](http://www.digikey.com/product-detail/en/PDB-C139/PDB-C139-ND/480579) | $4.59 ea
  Side looking photodiode TO-92 | Advanced Photonix PDB-C158 | [Digikey PDB-C158](http://www.digikey.com/product-detail/en/PDB-C158/PDB-C158-ND/480589) | $3.33 ea
  Orange (610nm) diffuse LED 5mm | Kingbright WP7113 | [Digikey 754-1896](http://www.digikey.com/product-detail/en/WP7113ND/754-1896-ND/3084223) | $0.11 ea
-
