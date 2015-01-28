@@ -2,7 +2,7 @@
 
 brush motor https://www.adafruit.com/products/711 $1.95
 
-see issue #1
+see [issue #1](https://github.com/hivebio/ministat-1/issues/1)
 
 ### Stir bar
 
