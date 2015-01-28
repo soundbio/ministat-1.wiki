@@ -1,0 +1,20 @@
+### Stir motor
+
+brush motor https://www.adafruit.com/products/711 $1.95
+
+see issue #1
+
+### Stir bar
+
+http://www.stirbars.com/ :
+SBM-1506-OVL  OVAL	 
+Length 15 mm, Diameter 6 mm, PTFE
+Quantity Per: 10-pack  Price: 38.00 
+
+VWR brand, suggested in Klavins wiki :
+9.5 x 19 mm (3/8 x 3/4") 58949-006
+Case of 50	$569.00   Each	$11.22
+
+### drive magnets
+
+Klavins wiki suggests http://magnet4less.com	 ND012-N50  1/4" dia x 1/8" thk
