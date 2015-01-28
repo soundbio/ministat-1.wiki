@@ -21,7 +21,7 @@ http://apexmagnets.com :
 
 Klavins wiki suggests http://magnet4less.com	 ND012-N50  1/4" dia x 1/8" thk
 
-These look equivalent; with small-order charge and shippling, magnet4less was slightly more expensive
+These look equivalent; with small-order charge and shipping, magnet4less was slightly more expensive
 
 ### Components
 
