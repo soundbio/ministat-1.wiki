@@ -16,5 +16,7 @@ VWR brand, suggested in Klavins wiki :
 Case of 50	$569.00   Each	$11.22
 
 ### drive magnets
+http://apexmagnets.com :
+1/4"x 1/8" Disc - Neodymium Rare Earth Magnet	M14x18DI	1pk 20pcs	$8.99
 
 Klavins wiki suggests http://magnet4less.com	 ND012-N50  1/4" dia x 1/8" thk
