@@ -20,3 +20,11 @@ http://apexmagnets.com :
 1/4"x 1/8" Disc - Neodymium Rare Earth Magnet N48	M14x18DI	1pk 20pcs	$8.99
 
 Klavins wiki suggests http://magnet4less.com	 ND012-N50  1/4" dia x 1/8" thk
+
+### Components
+
+TODO: move component details into this list
+
+ item | mfr P/N  |   |  |
+ --- | --- |--- | ---
+ |  | [link]() | $0.00  ea 
