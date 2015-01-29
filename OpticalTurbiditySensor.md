@@ -1,3 +1,9 @@
+## Turbidity measurement function
+
+Turbidity (cloudiness) is an indirect measure of cell concentration. We measure it by measuring light attenuation from a source on one side of the test tube to a detector on the other side. In the literature, units are OD (Optical Density).
+
+There is a concern with interference from gas bubbles; more likely to be a problem with richer growth media.
+
 ## LED + photodiode system development
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/sensor_drilledBlock.jpg | height=300px]]
