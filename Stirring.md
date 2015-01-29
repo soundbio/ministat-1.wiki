@@ -1,3 +1,13 @@
+# To stir or not to stir
+
+## Air agitation
+
+This has worked well for chemostat work at Soroc(?) Lab. Air is injected through a long needle going to the bottom of the tube.
+
+## Mechanical agitation
+
+Klavins lab uses magnetic stirrer.
+
 ### Stir motor
 
 brush motor https://www.adafruit.com/products/711 $1.95
