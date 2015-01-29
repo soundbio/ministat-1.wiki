@@ -2,7 +2,7 @@
 
 ## Air agitation
 
-This has worked well for chemostat work at Soroc(?) Lab. Air is injected through a long needle going to the bottom of the tube.
+This has worked well for chemostat work at UW Sauro Lab. Air is injected through a long needle going to the bottom of the tube.
 
 ## Mechanical agitation
 
