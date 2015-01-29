@@ -19,4 +19,4 @@ Variables are defined in a dialog:
 [[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/bridge_control_vars.png]]
 
 The data format is defined with an "RX8 command string", e.g.:
-`RX8 [ H = 52 ] @0photo @1photo @2photo @3photo X @0pump @1pump @2pump @3pump X @0volt @1volt @2volt @3volt X @0corr @1corr @2corr @3corr X @0count @1count`
+`RX8 [ H = 52 ] @0photo @1photo @2photo @3photo X @0pump @1pump @2pump @3pump X @0volt @1volt @2volt @3volt X @0corr @1corr @2corr @3corr X @0count @1count` that must correspond with the print statements in the firmware.
