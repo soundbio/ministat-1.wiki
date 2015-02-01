@@ -19,3 +19,4 @@ We are inspired by work at the [University of Washington](https://depts.washingt
 * [[PeristalticPump]]
 * [[Microcontroller]]
 * [[Stirring]]
+* [[TemperatureControl]]
