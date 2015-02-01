@@ -3,7 +3,7 @@ Welcome to the ministat-1 wiki, a project of the [HiveBio](http://hivebio.org/) 
 ***
 
 ## Evolution experiments
-[Chemostat](http://en.wikipedia.org/wiki/Chemostat)Chemostat,[Turbidostat](http://en.wikipedia.org/wiki/Turbidostat)Turbidostat and Auxostat[Auxostat](http://en.wikipedia.org/wiki/Auxostat) are all variants of the same concept: the idea is to build a piece of equipment that allow the culture of cells (or viruses/phages and the cells they infect) in a steady state conditions. That is, the purpose is to guarantee that the conditions of culture are always exactly the same, no matter at what moment sampling occurs. 
+[Chemostat](http://en.wikipedia.org/wiki/Chemostat),[Turbidostat](http://en.wikipedia.org/wiki/Turbidostat) and [Auxostat](http://en.wikipedia.org/wiki/Auxostat) are all variants of the same concept: the idea is to build a piece of equipment that allow the culture of cells (or viruses/phages and the cells they infect) in a steady state conditions. That is, the purpose is to guarantee that the conditions of culture are always exactly the same, no matter at what moment sampling occurs. 
 
 * [[OrganismSelection]]
 
