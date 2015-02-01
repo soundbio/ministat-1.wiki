@@ -28,8 +28,11 @@ Stepper vs brush: [issue #1](https://github.com/hivebio/ministat-1/issues/1)
  DC motor "130" size | Adafruit 711 | [Adafruit](https://www.adafruit.com/products/711) | $1.95 ea
 
 #### Alternative components
+
+(Some of these from Klavins lab bill of materials)
+
  item | mfr P/N  |   |  |
  --- | --- |--- | ---
- stir bar 9.5 x 19 mm (3/8 x 3/4") |  VWR 58949-006 | [VWR}(https://us.vwr.com/store/catalog/product.jsp?product_id=4907219) | $11.22ea
+ stir bar 9.5 x 19 mm (3/8 x 3/4") |  VWR 58949-006 | [VWR](https://us.vwr.com/store/catalog/product.jsp?product_id=4907219) | $11.22ea
  disc magnet 1/4" dia x 1/8" thk |  ND012-N50 | [magnet4less](http://magnet4less.com) |	 
 
