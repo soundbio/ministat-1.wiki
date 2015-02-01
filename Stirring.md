@@ -8,6 +8,8 @@ This has worked well for chemostat work at UW Sauro Lab. Air is injected through
 
 Klavins lab uses magnetic stirrer.
 
+[[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/spinner.jpg | height=300px]]
+
 ### Stir motor
 
 brush motor https://www.adafruit.com/products/711 $1.95
