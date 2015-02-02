@@ -12,7 +12,7 @@ Initial configuration of hivebio stir drive:
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/spinner.jpg | height=300px]]
 
-Magnets shown are anchored in wooden rotor with hot melt glue. 1.5-volt AA cell runs it a little bit fast.
+Magnets shown are anchored in wooden rotor with hot melt glue. 1.5-volt AA cell runs it a little bit fast. Motor shown is 0.780" dia x 0.588" across flats x 1.138 long body (not including front shaft extension 0.300", rear shaft extension 0.035").
 
 ### Stir motor
 Stepper vs brush: [issue #1](https://github.com/hivebio/ministat-1/issues/1)
