@@ -3,9 +3,9 @@ Welcome to the ministat-1 wiki, a project of the [HiveBio](http://hivebio.org/) 
 ***
 ## Building our own open-source lab equipment
 A in-depth perspective and introduction to Open-Source, DIY Lab Equipment can be found in the great book from J Pearce (Professor at Michigan Technological University): [Open-Source Lab](http://store.elsevier.com/Open-Source-Lab/Joshua-Pearce/isbn-9780124104624/), 1st Edition. The book is available in both ePub format and paper. In particular, chapters relevant to this project are: 
-Chapter 1 Open Licensing - Advanced Sharing (details the different Open-source Hardware licenses available)
-Chapter 2. Open-Source Microcontrollers for Science: How to Use, Design Automated Equipment with, and Troubleshoot
-Chapter 5. RepRap for Science: How to Use, Design, and Troubleshoot the Self-Replicating 3-D Printer
+* Chapter 1 Open Licensing - Advanced Sharing (details the different Open-source Hardware licenses available)
+* Chapter 2. Open-Source Microcontrollers for Science: How to Use, Design Automated Equipment with, and Troubleshoot
+* Chapter 5. RepRap for Science: How to Use, Design, and Troubleshoot the Self-Replicating 3-D Printer
 
 ## Evolution experiments
 [Chemostat](http://en.wikipedia.org/wiki/Chemostat),[Turbidostat](http://en.wikipedia.org/wiki/Turbidostat) and [Auxostat](http://en.wikipedia.org/wiki/Auxostat) are all variants of the same concept: the idea is to build a piece of equipment that allows the culture of cells (or viruses/phages and the cells they infect) in a steady state condition. That is, the purpose is to guarantee that the conditions of culture are always exactly the same, no matter at what moment sampling occurs. The primary objective of HiveBio's project is to use a multiplexed chemostat system (the ministat) to conduct interesting evolution experiments.
