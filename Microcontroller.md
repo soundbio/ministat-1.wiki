@@ -6,7 +6,9 @@ Using http://www.cypress.com/?rID=92146 $4 prototyping kit to start.
 [[http://www.cypress.com/fckimages/myresources/CY8CKit-049_sm(1).jpg]]
 
 PSoC configuration as of [7-Feb-2015](https://github.com/hivebio/ministat-1/commit/d1fe8b43c2868db74993091337ab0274ac9e483b)
+
 [[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/ministat1_snap.png]]
+
 [[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/ministat1_p2_snap.png]]
 
 ### Serial Communications
@@ -17,17 +19,18 @@ The prototyping kit implements a standard USB serial interface which will enumer
 1. via Cypress Bridge Control Panel (see below)
 1. via Cypress Bootloader Host application to install new firmware
 
-As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in main.c in the area beginning here:
+As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in `main.c` in the area beginning thus:
 
-`
+```
         // watch for serial input
         // simple serial command protocol, single-letter commands:
         //    [<numeric parameter>]<command letter>
         // e.g. '150s' sets stir speed to 150
         //
         if (Host_UART_SpiUartGetRxBufferSize() != 0) {
+  [...]
+```
 
-`
 Commands:
 
 * nnn**s** -- set stir motor PWM value to nnn (range 0 - 1023)
