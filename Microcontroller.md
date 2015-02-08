@@ -5,8 +5,24 @@
 Using http://www.cypress.com/?rID=92146 $4 prototyping kit to start.
 [[http://www.cypress.com/fckimages/myresources/CY8CKit-049_sm(1).jpg]]
 
-PSoC configuration as of [25-Jan-2015](https://github.com/hivebio/ministat-1/commit/f45420f6ede51c96521f735c038aa995f1dc399b)
+PSoC configuration as of [7-Feb-2015](https://github.com/hivebio/ministat-1/commit/d1fe8b43c2868db74993091337ab0274ac9e483b)
 [[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/ministat1_snap.png]]
+[[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/ministat1_p2_snap.png]]
+
+### Serial Communications
+
+The prototyping kit implements a standard USB serial interface which will enumerate as a COM port (or on linux, as /dev/ttyACM0). This COM port allows input from and output to the device
+
+1. via a terminal program (e.g. Hyperterminal)
+1. via Cypress Bridge Control Panel (see below)
+1. via Cypress Bootloader Host application to install new firmware
+
+As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in main.c:
+
+`
+blah blah
+`
+
 
 ### Cypress Bridge Control Panel
 
