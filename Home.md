@@ -1,7 +1,7 @@
 Welcome to the ministat-1 wiki, a project of the [HiveBio](http://hivebio.org/) community laboratory in Seattle, WA!
 
 ***
-## Evolution experiments
+## Building our own open-source lab equipment
 A in-depth perspective and introduction to Open-Source, DIY Lab Equipment can be found in the great book from J Pearce (Professor at Michigan Technological University): [Open-Source Lab](http://store.elsevier.com/Open-Source-Lab/Joshua-Pearce/isbn-9780124104624/), 1st Edition. The book is available in both ePub format and paper. In particular, chapters relevant to this project are: 
 Chapter 1 Open Licensing - Advanced Sharing (details the different Open-source Hardware licenses available)
 Chapter 2. Open-Source Microcontrollers for Science: How to Use, Design Automated Equipment with, and Troubleshoot
