@@ -1,4 +1,7 @@
-Welcome to the ministat-1 wiki, a project of the [HiveBio](http://hivebio.org/) community laboratory in Seattle, WA!
+## Welcome to the ministat-1 wiki
+...a project of the [HiveBio](http://hivebio.org/) community laboratory in Seattle, WA!
+
+[[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/MinistatOverview.png | height=400px]]
 
 ***
 ## Building our own open-source lab equipment
