@@ -5,7 +5,7 @@
 
 ***
 ## Building our own open-source lab equipment
-A in-depth perspective and introduction to Open-Source, DIY Lab Equipment can be found in the great book from J Pearce (Professor at Michigan Technological University): [Open-Source Lab](http://store.elsevier.com/Open-Source-Lab/Joshua-Pearce/isbn-9780124104624/), 1st Edition. The book is available in both ePub format and paper. In particular, chapters relevant to this project are: 
+A in-depth perspective and introduction to Open-Source, DIY Lab Equipment can be found in the great book from J Pearce (Professor at Michigan Technological University): [Open-Source Lab](http://store.elsevier.com/Open-Source-Lab/Joshua-Pearce/isbn-9780124104624/), 1st Edition. The book is available for purchase in both paper and ePub format. In particular, chapters relevant to this project are: 
 * Chapter 1 Open Licensing - Advanced Sharing (details the different Open-source Hardware licenses available)
 * Chapter 2. Open-Source Microcontrollers for Science: How to Use, Design Automated Equipment with, and Troubleshoot
 * Chapter 5. RepRap for Science: How to Use, Design, and Troubleshoot the Self-Replicating 3-D Printer
@@ -16,7 +16,9 @@ A in-depth perspective and introduction to Open-Source, DIY Lab Equipment can be
 The first order of business, once we have achieved a working prototype, is to devise a simple experiment to validate we can use our ministat and achieve similar results that have been obtained in the academic microbiology community. This will serve as a first "benchmark", as well as participate in the wide push for scientific reproducability. The criteria for choosing this first experiment in the context of the HiveBio community lab are the following:
 * Safety. We want to culture organisms and systems that are safe to use in the context of a community lab. 
 * Cost. The experiment must use widely available strains, and the analysis of the population must be cheap enough 
-* Reproducibility. In most complex evolution experiments, the different "evolutionary paths" found by individual cells or populations 
+* Reproducibility. In most complex evolution experiments, the different "evolutionary paths" found by individual cells or populations are such that vastly different solutions are "found", or "evolved" by the micro-organism(s) to the same problem. Because our first experiments are aimed at demonstrating that our Hivebio ministat will be performing well, we wish to pick an evolution experiment simple enough that we are statistically likely to find similar solutions, or at least mutations in the same genetic locus or gene. 
+
+Currently, we are considering repeating some of the E coli/lambda phage experiments from Rich Lenski's lab at Michigan State University. Here is a link to the [paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306806/) describing the experiment we will attempt to reproduce at Hivebio.
 
 * [[OrganismSelection]]
 
