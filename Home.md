@@ -18,7 +18,7 @@ The first order of business, once we have achieved a working prototype, is to de
 * Cost. The experiment must use widely available strains, and the analysis of the population must be cheap enough 
 * Reproducibility. In most complex evolution experiments, the different "evolutionary paths" found by individual cells or populations are such that vastly different solutions are "found", or "evolved" by the micro-organism(s) to the same problem. Because our first experiments are aimed at demonstrating that our Hivebio ministat will be performing well, we wish to pick an evolution experiment simple enough that we are statistically likely to find similar solutions, or at least mutations in the same genetic locus or gene. 
 
-Currently, we are considering repeating some of the E coli/lambda phage experiments from Rich Lenski's lab at Michigan State University. Here is a link to the [paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306806/) describing the experiment we will attempt to reproduce at Hivebio.
+Currently, we are considering repeating some of the E coli/lambda phage experiments from Rich Lenski's lab at Michigan State University. Here is a link to the [paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306806/) describing the experiment we will attempt to reproduce at Hivebio. I (Alex Zanghellini) will try to add more pointers as we define our experimental plan.
 
 * [[OrganismSelection]]
 
