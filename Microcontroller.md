@@ -17,11 +17,23 @@ The prototyping kit implements a standard USB serial interface which will enumer
 1. via Cypress Bridge Control Panel (see below)
 1. via Cypress Bootloader Host application to install new firmware
 
-As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in main.c:
+As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in main.c in the area beginning here:
 
 `
-blah blah
+        // watch for serial input
+        // simple serial command protocol, single-letter commands:
+        //    [<numeric parameter>]<command letter>
+        // e.g. '150s' sets stir speed to 150
+        //
+        if (Host_UART_SpiUartGetRxBufferSize() != 0) {
+
 `
+Commands:
+
+* nnn**s** -- set stir motor PWM value to nnn (range 0 - 1023)
+* nnn**p** -- set pump motor PWM running value to nnn (range 0 - 1023)
+* **P** -- toggle pump motor on/off
+* nnn**R** -- start RX8 data reporting mode, publish nnn samples, then stop
 
 
 ### Cypress Bridge Control Panel
