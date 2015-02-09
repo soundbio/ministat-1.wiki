@@ -23,7 +23,7 @@ Currently, we are considering repeating some of the E coli/lambda phage experime
 * [[OrganismSelection]]
 
 ## Turbidostat instrument development
-We are inspired by work at the [University of Washington](https://depts.washington.edu/soslab/turbidostat/pmwiki/pmwiki.php).
+We are inspired by work at the University of Washington [Klavins Lab](https://depts.washington.edu/soslab/turbidostat/pmwiki/pmwiki.php) and [Dunham Lab](http://dunham.gs.washington.edu/DunhamLabMinistats.pdf).
 
 * [[OpticalTurbiditySensor]]
 * [[PeristalticPump]]
