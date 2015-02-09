@@ -11,6 +11,8 @@ PSoC configuration as of [7-Feb-2015](https://github.com/hivebio/ministat-1/comm
 
 [[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/ministat1_p2_snap.png]]
 
+[[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/psoc_pinout.png]]
+
 ### Serial Communications
 
 The prototyping kit implements a standard USB serial interface which will enumerate as a COM port (or on linux, as /dev/ttyACM0). This COM port allows input from and output to the device
@@ -35,7 +37,7 @@ Commands:
 
 * nnn**s** -- set stir motor PWM value to nnn (range 0 - 1023)
 * nnn**p** -- set pump motor PWM running value to nnn (range 0 - 1023)
-* **P** -- toggle pump motor on/off
+* nnn**P** -- run pump for nnn steps (counted from pump feedback sensor)
 * nnn**R** -- start RX8 data reporting mode, publish nnn samples, then stop
 
 
