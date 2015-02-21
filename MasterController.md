@@ -43,13 +43,13 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
 
 1. Connect monitor, keyboard, and mouse to the RPi, insert the micro SD card, and apply power. Sign in with the default user "linaro", password "linaro".
 
-1. If you have a USB-wifi adapter installed, you will need to edit a configuration file to make it useful.
+1. If you have a USB-wifi adapter installed, you will need to edit a configuration file to make it useful. (More info [here](http://www.maketecheasier.com/setup-wifi-on-raspberry-pi))
  1. Start the editor
 
    `gksudo leafpad /etc/wpa_supplicant/wpa_supplicant.conf`
 
- 1. Enter the following text:
-
+ 1. Enter text similar to this (this is the setup for my home DSL router):
+    ```
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
     
@@ -61,6 +61,6 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
             pairwise=CCMP
             auth_alg=OPEN
     }
-
+```
 
 See also [this](http://wiki.ros.org/indigo/Installation/UbuntuARM)
