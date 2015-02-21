@@ -28,5 +28,6 @@ We are inspired by work at the University of Washington [Klavins Lab](https://de
 * [[OpticalTurbiditySensor]]
 * [[PeristalticPump]]
 * [[Microcontroller]]
+* [[MasterController]]
 * [[Stirring]]
 * [[TemperatureControl]]
