@@ -12,7 +12,15 @@ We are using the Raspberry Pi 2 Model B ([released early in 2015](http://www.ras
 
 See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid=c9d9428d6a9bf0077ab6f508357733ac)
 
-1. Download the Ubuntu 14.10 (uneric) version compiled for RPi2 from [torrent](http://vps.dryft.net/raspuntu-tjc-2015-02-16.zip.torrent) or [zipfile mirror](http://lucario.info/archive/raspuntu-tjc-2015-02-16.zip). Extract the OS image from the zip file, with
+1. Download the Ubuntu 14.10 (uneric) version compiled for RPi2 from [torrent](http://vps.dryft.net/raspuntu-tjc-2015-02-16.zip.torrent) or [zipfile mirror](http://lucario.info/archive/raspuntu-tjc-2015-02-16.zip).
+
+1. Check the file integrity:
+   ```
+ sha1sum raspuntu-tjc-2015-02-16.zip 
+39b1806ffcb063af0f36026900fdf188bb8d4aed  raspuntu-tjc-2015-02-16.zip
+```
+
+1. Extract the OS image from the zip file, with
 
   `unzip raspuntu-tjc-2015-02-16.zip`
 
