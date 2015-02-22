@@ -93,4 +93,62 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
 
 ### Install ROS
 
-See also [this](http://wiki.ros.org/indigo/Installation/UbuntuARM)
+Condensed from [these instructions](http://wiki.ros.org/indigo/Installation/UbuntuARM), which you should probably read.
+
+1. Install core ROS system.
+   ```
+     sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSIX
+     wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+     sudo apt-get update
+     sudo apt-get install ros-indigo-ros-base
+     sudo apt-get install python-rosdep
+     sudo rosdep init
+     rosdep update
+     sudo apt-get install python-rosinstall
+```
+1. Installation check. Run "roscore", then kill it with control-C. Output should be similar to this:
+   ```
+linaro@raspberry:~$ roscore
+... logging to /home/linaro/.ros/log/81fd68ec-bab7-11e4-b3a7-00212f2ff845/roslaunch-raspberry-2140.log
+Checking log directory for disk usage. This may take awhile.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+
+started roslaunch server http://raspberry:55791/
+ros_comm version 1.11.9
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: indigo
+ * /rosversion: 1.11.9
+
+NODES
+
+auto-starting new master
+process[master]: started with pid [2152]
+ROS_MASTER_URI=http://raspberry:11311/
+
+setting /run_id to 81fd68ec-bab7-11e4-b3a7-00212f2ff845
+process[rosout-1]: started with pid [2166]
+started core service [/rosout]
+
+^C[rosout-1] killing on exit
+[master] killing on exit
+Unhandled exception in thread started by 
+sys.excepthook is missing
+lost sys.stderr
+shutting down processing monitor...
+... shutting down processing monitor complete
+done
+linaro@raspberry:~$ 
+```
+1. Install rosbridge.
+   ```
+     sudo apt-get install ros-indigo-rosbridge-server
+```
+
+1. Make a catkin workspace for development. (condesed from [here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace))
+   ```
