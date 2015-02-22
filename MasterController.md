@@ -1,5 +1,3 @@
-## Master Controller
-
 A master "brain" supervises a number of culture-chamber "slave" microcontrollers.
 
 (Note: the master controller configuration is under development and this page may become stale often.)
