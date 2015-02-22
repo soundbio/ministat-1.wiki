@@ -25,7 +25,11 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
   `unzip raspuntu-tjc-2015-02-16.zip`
 
 1. Transfer to a micro SD card, minimum 4GB. (These Linux instructions are condensed from [eLinux.org](http://elinux.org/RPi_Easy_SD_Card_Setup#Flashing_the_SD_Card_using_Linux_.28including_on_a_Raspberry_Pi.21.29); Windows instructions are also available on the same web page.) Perform the following steps on a laptop or desktop computer running linux (e.g. Ubuntu).
- 1. Run `df -h` to see what devices are currently mounted.
+ 1. Run
+
+    `df -h`
+
+    to see what devices are currently mounted.
  1. Insert the SD card. Run `df -h` again. The device that wasn't there last time is your SD card. The left column gives the device name of your SD card. It will be listed as something like "/dev/sdd1" or "/dev/mmcblk0p1". The last part ("p1" or "1" respectively) is the partition number. (Note: removing partition suffix will give the "whole SD card" device name needed later.)
  1. Unmount the partition(s).
 
