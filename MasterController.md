@@ -16,22 +16,19 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
 
   `unzip raspuntu-tjc-2015-02-16.zip`
 
-1. Transfer to a micro SD card, minimum 4GB. (These Linux instructions mostly from [eLinux.org](http://elinux.org/RPi_Easy_SD_Card_Setup#Flashing_the_SD_Card_using_Linux_.28including_on_a_Raspberry_Pi.21.29); Windows instructions are on the same web page)
- 1. Run `df -h` to see what devices are currently mounted. If your computer has a slot for SD cards, insert the card. If not, insert the card into an SD card reader, then connect the reader to your computer.
+1. Transfer to a micro SD card, minimum 4GB. (These Linux instructions are condensed from [eLinux.org](http://elinux.org/RPi_Easy_SD_Card_Setup#Flashing_the_SD_Card_using_Linux_.28including_on_a_Raspberry_Pi.21.29); Windows instructions are also available on the same web page.) Perform the following steps on a laptop or desktop computer running linux (e.g. Ubuntu).
+ 1. Run `df -h` to see what devices are currently mounted.
+ 1. Insert the SD card. Run `df -h` again. The device that wasn't there last time is your SD card. The left column gives the device name of your SD card. It will be listed as something like "/dev/sdd1" or "/dev/mmcblk0p1". The last part ("p1" or "1" respectively) is the partition number. (Note: removing partition suffix will give the "whole SD card" device name needed later.)
+ 1. Unmount the partition(s).
 
- 1. Run `df -h` again. The device that wasn't there last time is your SD card. The left column gives the device name of your SD card. It will be listed as something like "/dev/mmcblk0p1" or "/dev/sdd1". The last part ("p1" or "1" respectively) is the partition number, but you want to write to the whole SD card, not just one partition, so you need to remove that part from the name (getting for example "/dev/mmcblk0" or "/dev/sdd") as the device for the whole SD card. Note that the SD card can show up more than once in the output of df: in fact it will if you have previously written a Raspberry Pi image to this SD card, because the Raspberry Pi SD images have more than one partition.
+    `umount /dev/sdd1`
 
- 1. Now that you've noted what the device name is, you need to unmount it so that files can't be read or written to the SD card while you are copying over the SD image. So run the command below, replacing "/dev/sdd1" with whatever your SD card's device name is (including the partition number)
-  `umount /dev/sdd1`
-  If your SD card shows up more than once in the output of df due to having multiple partitions on the SD card, you should unmount all of these partitions.
-
- 1. In the terminal write the image to the card with this command, making sure you replace the input file `if=` argument with the path to your .img file, and the "/dev/sdd" in the output file `of=` argument with the right device name (_this is very important:_ you _will_ lose all data on the hard drive on your computer if you get the wrong device name). Make sure the device name is the name of the whole SD card as described above, not just a partition of it (for example, sdd, not sdds1 or sddp1, or mmcblk0 not mmcblk0p1)
+    (Replace "/dev/sdd1" with your actual device name if different.) If your SD card shows up with multiple partitions, unmount all of them.
+ 1. In the terminal write the image to the card with this command, making sure you replace the input file `if=` argument with the path to your .img file, and the "/dev/sdd" in the output file `of=` argument with the device name of the whole SD card, not just a partition of it (for example, sdd, not sdds1 or sddp1, or mmcblk0 not mmcblk0p1)
 
    `sudo dd bs=4M if=~/Downloads/raspuntu-tjc.img of=/dev/sdd`
 
- 1. The dd command does not give any information of its progress and so may appear to have frozen. It could take more than five minutes to finish writing to the card. If your card reader has an LED it may blink during the write process. To see the progress of the copy operation you can run `sudo pkill -USR1 -n -x dd` in another terminal. The progress will be displayed (perhaps not immediately, due to buffering) in the original window, not the window with the `pkill` command.
-
- 1. After the transfer is complete, run the sync command (this will ensure the write cache is flushed and that it is safe to unmount your SD card):
+ 1. The dd command does not give any information of its progress and so may appear to have frozen. It could take more than five minutes to finish writing to the card. Be patient. After the transfer is complete, run the sync command (this will ensure the write cache is flushed and that it is safe to unmount your SD card):
 
     `sudo sync` 
 
