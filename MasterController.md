@@ -212,6 +212,7 @@ Tested components
  item | mfr P/N  |   |  |
  --- | --- |--- | ---
  Single Board Computer | Raspberry Pi 2 Model B | [MCM 83-16530](http://www.mcmelectronics.com/product/83-16530) | $35.00 ea 
+ USB Wifi Adapter | WiPi | [MCM 831-3058](http://www.mcmelectronics.com/product/DISTRIBUTED-BY-MCM-2133900-/831-3058) | $9.69 ea
  USB Wifi Adapter | Airlink AWLL5099 | [Amazon](http://www.amazon.com/Airlink-compatible-Wireless-Mini-USB-AWLL5099/dp/B006ZZUK5Y) | $16.00 ea
  16GB MicroSD memory card | Lexar | Office Depot | 
 
