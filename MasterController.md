@@ -178,5 +178,18 @@ linaro@raspberry:~$
 ```
 
 1. Test installation.
- 1. Attach the slave microcontroller to a USB port on the Raspberry Pi
+ 1. Attach the slave microcontroller to a USB port on the Raspberry Pi; check that it has installed itself:
+    ```
+    linaro@raspberry:~$ ls /dev/ttyACM*
+    /dev/ttyACM0
+```
+
+    (Note: Failure to install may be due to a cytherm conflict; look at the output of `dmesg` and see blacklist instructions above.)
+
+ 1. Run roscore (allow it time to start up) and then rosserial:
+    ```
+    roscore &
+    source install/setup.sh
+    rosrun rosserial_python serial_node.py /dev/ttyACM0
+```
 
