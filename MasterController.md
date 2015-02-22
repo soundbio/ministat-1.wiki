@@ -153,7 +153,7 @@ linaro@raspberry:~$
      sudo apt-get install ros-indigo-rosbridge-server
 ```
 
-1. Make a catkin workspace for development. (condesed from [here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace))
+1. Make a catkin workspace for development. (condensed from [here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace))
    ```
     cd ~/
     mkdir -p catkin_ws/src
