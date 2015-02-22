@@ -105,7 +105,10 @@ Condensed from [these instructions](http://wiki.ros.org/indigo/Installation/Ubun
      sudo rosdep init
      rosdep update
      sudo apt-get install python-rosinstall
+     echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+     source ~/.bashrc
 ```
+
 1. Installation check. Run "roscore", then kill it with control-C. Output should be similar to this:
    ```
 linaro@raspberry:~$ roscore
@@ -152,3 +155,28 @@ linaro@raspberry:~$
 
 1. Make a catkin workspace for development. (condesed from [here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace))
    ```
+    cd ~/
+    mkdir -p catkin_ws/src
+    cd catkin_ws/src/
+    catkin_init_workspace
+    cd ..
+    catkin_make
+```
+
+1. Get rosserial, a package for ROS communications with small embedded systems (like our slave microcontrollers) which are too lightweight to support the standard ROS TCP/IP messaging. There is a standard rosserial package available, but it does not include PSoC4 support. Therefore we use the forked rosserial from chuck-h.
+   ```
+   cd ~/catkin_ws/src/
+   git clone https://github.com/chuck-h/rosserial.git 
+   cd rosserial/
+   git checkout indigo-devel
+```
+
+1. Build the rosserial package (this takes a while).
+   ```
+   cd ~/catkin_ws
+   catkin_make install
+```
+
+1. Test installation.
+ 1. Attach the slave microcontroller to a USB port on the Raspberry Pi
+
