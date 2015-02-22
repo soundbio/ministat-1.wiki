@@ -205,4 +205,18 @@ linaro@raspberry:~$
      linaro@raspberry:~$
 ```
 
+## Components
+
+Tested components
+
+ item | mfr P/N  |   |  |
+ --- | --- |--- | ---
+Single Board Computer | Raspberry Pi 2 Model B | [Digikey 475-1077](http://www.digikey.com/product-detail/en/SFH%20213/475-1077-ND/607286) | $0.55 ea 
+ Red (640nm) diffuse LED 5mm | Kingbright WP7113SRD/E | [Digikey 754-1276](http://www.digikey.com/product-detail/en/WP7113SRD%2FE/754-1276-ND/1747675) | $0.12 ea
+
+Other components (most of these we have a few parts on hand)
+
+ item | mfr P/N  |   |  |
+ --- | --- |--- | ---
+  Flat face photodiode 5mm | Advanced Photonix PDB-C139 | [Digikey PDB-C139](http://www.digikey.com/product-detail/en/PDB-C139/PDB-C139-ND/480579) | $4.59 ea
 
