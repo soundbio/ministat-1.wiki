@@ -71,16 +71,19 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
 ```
 
 1. Set up repositories for `apt-get`.
- 1. Check that the `/etc/apt/sources.list.d` file contains the ubuntu main repo's; if not, edit.
+ 1. Check that the `/etc/apt/sources.list.d` file contains the ubuntu main repo's; if not, edit. File should contain
     ```
-deb http://ports.ubuntu.com/ubuntu-ports/ utopic main restricted universe multiverse
-deb-src http://ports.ubuntu.com/ubuntu-ports/ utopic main restricted universe multiverse
+    deb http://ports.ubuntu.com/ubuntu-ports/ utopic main restricted universe multiverse
+    deb-src http://ports.ubuntu.com/ubuntu-ports/ utopic main restricted universe multiverse
 ```
+
  1. Add the ROS repositories:
     ```
-sudo -s
-echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
-exit
+    sudo -s
+    echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
+    exit
 ```
+
+### Install ROS
 
 See also [this](http://wiki.ros.org/indigo/Installation/UbuntuARM)
