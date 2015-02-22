@@ -30,7 +30,7 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
     `df -h`
 
     to see what devices are currently mounted.
- 1. Insert the SD card. Run `df -h` again. The device that wasn't there last time is your SD card. The left column gives the device name of your SD card. It will be listed as something like "/dev/sdd1" or "/dev/mmcblk0p1". The last part ("p1" or "1" respectively) is the partition number. (Note: removing partition suffix will give the "whole SD card" device name needed later.)
+ 1. Insert the SD card. Run `df -h` again. The device that wasn't there last time is your SD card. The left column gives the device name of your SD card. It will be listed as something like "/dev/sdd1" or "/dev/mmcblk0p1". The last part ("1" or "p1" respectively) is the partition number. (Note: removing partition suffix will give the "whole SD card" device name needed later.)
  1. Unmount the partition(s).
 
     `umount /dev/sdd1`
