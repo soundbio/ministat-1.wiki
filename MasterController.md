@@ -73,7 +73,7 @@ See also [this](http://www.raspberrypi.org/forums/viewtopic.php?f=56&t=98997&sid
 1. There is, unfortunately, a USB device ID conflict related to the serial device in our "slave" microcontroller boards. To keep them from masquerading as electronic thermometers, do
    ```
    sudo -s
-   echo "blacklist cytherm" >> /etc/modprobe.d/blacklist
+   echo "blacklist cytherm" >> /etc/modprobe.d/blacklist-cytherm.conf
    exit
 ```
 
