@@ -53,3 +53,30 @@ Variables are defined in a dialog:
 
 The data format is defined with an "RX8 command string", e.g.:
 `RX8 [ H = 52 ] @0photo @1photo @2photo @3photo X @0pump @1pump @2pump @3pump X @0volt @1volt @2volt @3volt X @0corr @1corr @2corr @3corr X @0count @1count` that must correspond with the print statements in the firmware.
+
+### ROS integration
+
+Microcontroller firmware routines access the ROS communications through source files in the `rosserial/rosserial_client` and `rosserial/rosserial_psoc4` directories, and message header files in the `include/ros_lib` directory.
+
+#### Building message headers
+
+The message headers are built programmatically based on *.msg files. At this time the build operation is only supported on a linux host in a somewhat awkward fashion. To be improved!
+
+1. Create a catkin environment and link to the PSoC Creator subdirectories. (Directory locations are for Chuck's laptop, edit as necessary)
+```
+   mkdir-p ~/catkin_hb/src
+   cd ~/catkin_hb/src
+   catkin_init_workspace
+   cd ..
+   catkin_make install
+   source install/setup.sh
+   ln -s '/media/C/Documents and Settings/Chuck/My Documents/PSoC Creator/ministat-1/HivoStatRos.cydsn/rosserial' rosserial
+   ln -s '/media/C/Documents and Settings/Chuck/My Documents/PSoC Creator/ministat-1/HivoStatRos.cydsn/include' ros_lib_include
+```
+
+1. Build ros_lib
+```
+   rosrun rosserial_psoc4 make_libraries.py ros_lib_include
+```
+
+
