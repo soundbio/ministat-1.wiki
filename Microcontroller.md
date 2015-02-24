@@ -21,7 +21,7 @@ The prototyping kit implements a standard USB serial interface which will enumer
 1. via Cypress Bridge Control Panel (see below)
 1. via Cypress Bootloader Host application to install new firmware
 
-_Update 24-Feb-2015:_ There is also a ROS message-based version (project `HivoStatROS.cydsn` in the PSoC Creator workspace) described later on this page. The simple serial commands described here are implemented in project `MiniStat.cydsn`)
+_Update 24-Feb-2015:_ There is also a ROS message-based version (project `HivoStatRos.cydsn` in the PSoC Creator workspace) described later on this page. The simple serial commands described here are implemented in project `MiniStat.cydsn`)
 
 As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in `main.c` in the area beginning thus:
 
@@ -76,8 +76,14 @@ The message headers are built programmatically based on *.msg files. At this tim
    ln -s '/media/C/Documents and Settings/Chuck/My Documents/PSoC Creator/ministat-1/HivoStatRos.cydsn/include' ros_lib_include
 ```
 
-1. Build ros_lib
+1. Build ros_lib.
+ 1. If there is stale information in the ros_lib subdirectory, you must first remove it:
+    ```
+   rm -rf ~/catkin_hb/ros_lib_include/ros_lib
 ```
+
+ 1. Then
+    ```
    rosrun rosserial_psoc4 make_libraries.py ros_lib_include
 ```
 
