@@ -21,6 +21,8 @@ The prototyping kit implements a standard USB serial interface which will enumer
 1. via Cypress Bridge Control Panel (see below)
 1. via Cypress Bootloader Host application to install new firmware
 
+_Update 24-Feb-2015:_ There is also a ROS message-based version (project `HivoStatROS.cydsn` in the PSoC Creator workspace) described later on this page. The simple serial commands described here are implemented in project `MiniStat.cydsn`)
+
 As of 7-Feb-2015, you can send a limited number of commands to the microcontroller from the terminal interface; these are defined in `main.c` in the area beginning thus:
 
 ```
