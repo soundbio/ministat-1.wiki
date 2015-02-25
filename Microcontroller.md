@@ -58,13 +58,13 @@ The data format is defined with an "RX8 command string", e.g.:
 
 ### ROS integration
 
-Microcontroller firmware routines access the ROS communications through source files in the `rosserial/rosserial_client` and `rosserial/rosserial_psoc4` directories, and message header files in the `include/ros_lib` directory.
+Microcontroller firmware routines access the ROS communications through source files and message header files in the `include/ros_lib` subdirectory in the PSoC Creator workspace. Source files are copied from `rosserial/rosserial_client` and `rosserial/rosserial_psoc4` directories into `include/ros_lib`, and message header files are generated automatically. The whole process of copying and message generation is handled by the `make_libraries.py` script.
 
 #### Building message headers
 
-The message headers are built programmatically based on *.msg files. At this time the build operation is only supported on a linux host in a somewhat awkward fashion. To be improved!
+The message headers are built programmatically based on `*.msg` files. At this time the build operation is only supported on a linux host in a somewhat awkward fashion. To be improved!
 
-1. Create a catkin environment and link to the PSoC Creator subdirectories. (Directory locations are for Chuck's laptop, edit as necessary)
+1. Create a catkin environment in the linux filesystem and link to the PSoC Creator subdirectories. (Directory locations are for Chuck's laptop, edit as necessary)
 ```
    mkdir-p ~/catkin_hb/src
    cd ~/catkin_hb/src
@@ -87,4 +87,12 @@ The message headers are built programmatically based on *.msg files. At this tim
    rosrun rosserial_psoc4 make_libraries.py ros_lib_include
 ```
 
+#### Developing HivoStatRos Code
 
+It is convenient to develop PSoC code for ROS in C++ in the PSoC Creator environment on Windows. The Cypress toolkit is oriented primarily toward C development, so certain operations must be performed manually
+* source code files must be manually marked as "C_FILE" type using the right-click Properties tab
+* C++ - specific compiler flags are used, which cause warnings when C files are processed. These warnings can be ignored.
+
+Application source files (*.cpp, *.h) are usually placed at "top level", in the `HivoStatRos.cydsn` directory.
+
+If you decide to add a new message type (i.e. write a `xxx.msg` file), you will need to re-run the ros_lib build process, described above, on a linux machine. 
