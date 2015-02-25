@@ -65,7 +65,7 @@ Microcontroller firmware routines access the ROS communications through source f
 The message headers are built programmatically based on `*.msg` files. At this time the build operation is only supported on a linux host in a somewhat awkward fashion. To be improved!
 
 1. Create a catkin environment in the linux filesystem and link to the PSoC Creator subdirectories. (Directory locations are for Chuck's laptop, edit as necessary)
-```
+   ```
    mkdir-p ~/catkin_hb/src
    cd ~/catkin_hb/src
    catkin_init_workspace
@@ -79,18 +79,18 @@ The message headers are built programmatically based on `*.msg` files. At this t
 1. Build ros_lib.
  1. If there is stale information in the ros_lib subdirectory, you must first remove it:
     ```
-   rm -rf ~/catkin_hb/ros_lib_include/ros_lib
+    rm -rf ~/catkin_hb/ros_lib_include/ros_lib
 ```
 
  1. Then
     ```
-   rosrun rosserial_psoc4 make_libraries.py ros_lib_include
+    rosrun rosserial_psoc4 make_libraries.py ros_lib_include
 ```
 
 #### Developing HivoStatRos Code
 
-It is convenient to develop PSoC code for ROS in C++ in the PSoC Creator environment on Windows. The Cypress toolkit is oriented primarily toward C development, so certain operations must be performed manually
-* source code files must be manually marked as "C_FILE" type using the right-click Properties tab
+It is convenient to develop PSoC code for ROS in C++ in the PSoC Creator environment on Windows. The Cypress toolkit is oriented primarily toward C (rather than C++) development, so there are certain workarounds
+* `*.cpp` source code files must be manually marked as "C_FILE" type using the right-click Properties tab
 * C++ - specific compiler flags are used, which cause warnings when C files are processed. These warnings can be ignored.
 
 Application source files (*.cpp, *.h) are usually placed at "top level", in the `HivoStatRos.cydsn` directory.
