@@ -7,7 +7,7 @@ This page discusses mechanical parts including 3D printed parts ... someday.
 
 ###Mechanical Parts List
 
-| Price/ea (USD) | Qty | Item Description |     Vendor    | Vendor's # |
+| Price/ea (USD) | Qty | Item Description |     Vendor    | Vendor's Part # |
 | --- | --- | --- | --- | --- |
 | 1.00 | 1 | #5 silicone rubber stoppers | [WidgetCo](http://www.widgetco.com/5-white-silicone-rubber-stoppers) | 7-SR-5-S |
 | ~1.00 | 1 | Pyrex Vista 25 x 150mm Rimless Glass Culture Tube | [eBay](http://www.ebay.com/) | 9800 or 70820 |
