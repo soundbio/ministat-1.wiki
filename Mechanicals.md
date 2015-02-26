@@ -14,4 +14,4 @@ This page discusses mechanical parts including 3D printed parts ... someday.
 | 1.95 | 1 | DC Toy / Hobby Motor - 130 Size | [adafruit](http://www.adafruit.com/product/711) | #711 |
 | 11.00 | 1 | Peristaltic dosing Head 6V DC Dosing pump | [ebay vendor &nbsp;&nbsp;&nbsp;dz-stuid](http://www.ebay.com/usr/dz-stuido) | NA |
 | 0.12 | 2 | Rare Earth Magnets | [NewEgg](http://www.newegg.com/Product/Product.aspx?Item=9SIA1B60K03412) | 9SIA1B60K03412 |
-| 5.50 | 1 | Quincke spinal needle 18G x 5" | BD [SN18G501](http://www.neobits.com/) at NeoBits | xxx |
+| 5.50 | 1 | Quincke spinal needle 18G x 5" | [Neobits](http://www.neobits.com/) | SN18G501|
