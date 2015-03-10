@@ -32,3 +32,5 @@ We are inspired by work at the University of Washington [Klavins Lab](https://de
 * [[Stirring]]
 * [[TemperatureControl]]
 * [[Mechanicals]]
+
+https://www.youtube.com/watch?v=LalxYDJORJc
