@@ -15,7 +15,7 @@ Estimating 0.5C absolute, 0.2C stability/consistency is adequate.
 Whatever approach is implemented, we should characterize its accuracy under varying ambient conditions. Ideas for what can we use as a calibration reference:
 * Calibrated glass thermometer, water bath
 * Distilled water ice/water bath for 0C reference
-* Platinum RTD as transfer reference
+* Platinum RTD as linear sensor for interpolation
 
 ### Direct test tube heating/cooling
 
