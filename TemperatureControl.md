@@ -12,14 +12,14 @@ What accuracy is needed?
 
 Estimating 0.5C absolute, 0.2C stability/consistency is adequate.
 
-Whatever approach is implemented, we should characterize its accuracy under varying ambient conditions. Ideas for what can we use as a calibration reference:
+Whatever approach is implemented, we should characterize its accuracy under varying ambient conditions and with different stirring/agitation conditions. Ideas for what can we use as a calibration reference:
 * Calibrated glass thermometer, water bath
 * Distilled water ice/water bath for 0C reference
 * Platinum RTD as linear sensor for interpolation
 
 ### Direct test tube heating/cooling
 
-We will place an electric resistance heater on the test tube and implement feedback temperature control using a thermistor temperature sensor. Ideally sensor measures the culture itself using a thermowell; alternatively the outside of the testube can be measured.
+We will place an electric resistance heater on the test tube and implement feedback temperature control using a thermistor temperature sensor. Ideally sensor measures the culture itself using a thermowell; alternatively the outside of the testube can be measured. 
 
 Proposed sensor is [Murata NXFT15XH103FA2B050](http://www.mouser.com/ProductDetail/Murata-Electronics/NXFT15XH103FA2B050/?qs=MY6wChARw2zAaOVWXBjKxw%3D%3D) 1.2mm dia thermistor, 10Kohm @ 25C, $0.90 from Mouser Electronics.
 
