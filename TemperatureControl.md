@@ -26,7 +26,7 @@ Proposed sensor is [Murata NXFT15XH103FA2B050](http://www.mouser.com/ProductDeta
 
 This spreadsheet shows the thermistor voltage response when using a 10k series resistor to the 1.024V internal reference of the microcontroller. Considering ADC resolution is 0.5mV/count, this is capable of resolving 0.1C over a reasonable range. [[ https://github.com/hivebio/ministat-1/blob/master/Docs/ThermistorResponseNXFT.xlsx ]]
 
-Heating element could be a power resistor (like this Caddock 15W resistor):
+Heating element could be a power resistor. In this picture a precision Caddock 15W resistor has been mounted to a copper collar made from a short section of plumbing pipe. Resistor is ~$3 from [Mouser](http://www.mouser.com/ProductDetail/Caddock/MP915-250-1/?qs=%2fha2pyFadug1D0IHX3u9%252bqMmB9zZenoVLs21DHTt9bcpu9c%2fO1DK7Q%3d%3d), could probably find something cheaper.
 [[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/heat_collar.jpg | height=300px]]
 
 
