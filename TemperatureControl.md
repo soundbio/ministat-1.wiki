@@ -21,7 +21,8 @@ Whatever approach is implemented, we should characterize its accuracy under vary
 
 We will place an electric resistance heater on the test tube and implement feedback temperature control using a thermistor temperature sensor. Ideally sensor measures the culture itself using a thermowell; alternatively the outside of the testube can be measured. 
 
-Proposed sensor is [Murata NXFT15XH103FA2B050](http://www.mouser.com/ProductDetail/Murata-Electronics/NXFT15XH103FA2B050/?qs=MY6wChARw2zAaOVWXBjKxw%3D%3D) 1.2mm dia thermistor, 10Kohm @ 25C, $0.90 from Mouser Electronics.
+Proposed sensor is [Murata NXFT15XH103FA2B050](http://www.mouser.com/ProductDetail/Murata-Electronics/NXFT15XH103FA2B050/?qs=MY6wChARw2zAaOVWXBjKxw%3D%3D) 1.2mm dia thermistor, 10Kohm @ 25C, $0.90 from Mouser Electronics. This fits inside a 2mm OD stainless steel tube as thermowell. (TBD: how to seal off end of thermowell.)
+[[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/tubing_thermistor.jpg ]]
 
 This spreadsheet shows the thermistor voltage response when using a 10k series resistor to the 1.024V internal reference of the microcontroller. Considering ADC resolution is 0.5mV/count, this is capable of resolving 0.1C over a reasonable range. [[ https://github.com/hivebio/ministat-1/blob/master/Docs/ThermistorResponseNXFT.xlsx ]]
 
