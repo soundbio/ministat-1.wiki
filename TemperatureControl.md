@@ -26,6 +26,10 @@ Proposed sensor is [Murata NXFT15XH103FA2B050](http://www.mouser.com/ProductDeta
 
 This spreadsheet shows the thermistor voltage response when using a 10k series resistor to the 1.024V internal reference of the microcontroller. Considering ADC resolution is 0.5mV/count, this is capable of resolving 0.1C over a reasonable range. [[ https://github.com/hivebio/ministat-1/blob/master/Docs/ThermistorResponseNXFT.xlsx ]]
 
+Heating element could be a power resistor (like this Caddock 15W resistor):
+[[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/heat_collar.jpg | height=300px]]
+
+
 ### Alternatives
 
 #### Incubator
