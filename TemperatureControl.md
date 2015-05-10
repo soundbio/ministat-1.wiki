@@ -12,10 +12,15 @@ What accuracy is needed?
 
 Estimating 0.5C absolute, 0.2C stability/consistency is adequate.
 
-Whatever approach is implemented, we should characterize its accuracy under varying ambient conditions and with different stirring/agitation conditions. Ideas for what can we use as a calibration reference:
-* Calibrated glass thermometer, water bath
-* Distilled water ice/water bath for 0C reference
-* Platinum RTD as linear sensor for interpolation
+Whatever approach is implemented, we should characterize its accuracy under varying ambient conditions and with different stirring/agitation conditions.
+
+### Calibration 10-May-2015
+This effort established calibration points for the Murata thermistor, in situ, as reported by the microcontroller.
+
+We used a platinum RTD [Heraeus 32207704](http://www.mouser.com/ProductDetail/Heraeus-Sensor-Technology/32207704/?qs=MQgg6%252bVqoaPzD8bze3g5zw%3D%3D) as reference temperature sensor. These are rated as "F 0.3" accuracy, which is ±(0.3 + 0.005 |t|) C relative to a theoretical linear 3850ppm/K response. We did a "kitchen verification" of 0C (ice bath) and 100C (boiling point); the measurements, 1000.7ohms@0C and 1387.5ohms@100C, were within the manufacturer's spec. [Note: tap water, not distilled water, was used.] The RTD was mounted in a 5/32" OD brass tube, with some heatsink grease to assist heat transfer.
+
+The thermistor and reference RTD, in their respective metal tubes, were inserted in the culture chamber tube, which contained about 45 ml of tap water. The water was heated from 24C ambient to 50C, with several pauses. During the pauses, when the temperature rate-of-change was small, corresponding measurements were made between thermistor ADC readings (reported via ROS) and RTD resistance (measured with a handheld multimeter).
+
 
 ### Direct test tube heating/cooling
 
@@ -40,3 +45,12 @@ The entire experiment can be placed inside an incubator.
 
 The test tubes could be partially submerged in a stabilized water bath. This might be more compact than an incubator.
 
+### Components
+
+#### Tested components
+
+ item | mfr P/N  |   |  |
+ --- | --- |--- | ---
+ Thermistor, 1.2mm dia, 10Kohm @ 25C |  Murata NXFT15XH103FA2B050 | [Mouser](http://www.mouser.com/ProductDetail/Murata-Electronics/NXFT15XH103FA2B050/?qs=MY6wChARw2zAaOVWXBjKxw%3D%3D) | $0.90 ea @ 1pc
+Platinum RTD, 1Kohm@0C | Heraeus 32207704 | [Mouser](http://www.mouser.com/ProductDetail/Heraeus-Sensor-Technology/32207704/?qs=MQgg6%252bVqoaPzD8bze3g5zw%3D%3D) | $3.09ea @ 1pc
+ Power Resistor, 25ohm 15W, TO-220 | Caddock MP915-250-1 | [Mouser](http://www.mouser.com/ProductDetail/Caddock/MP915-250-1/?qs=%2fha2pyFadug1D0IHX3u9%252bqMmB9zZenoVLs21DHTt9bcpu9c%2fO1DK7Q%3d%3d) | $3.24 ea @ 1pc
