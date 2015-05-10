@@ -19,7 +19,11 @@ This effort established calibration points for the Murata thermistor, in situ, a
 
 We used a platinum RTD [Heraeus 32207704](http://www.mouser.com/ProductDetail/Heraeus-Sensor-Technology/32207704/?qs=MQgg6%252bVqoaPzD8bze3g5zw%3D%3D) as reference temperature sensor. These are rated as "F 0.3" accuracy, which is ±(0.3 + 0.005 |t|) C relative to a theoretical linear 3850ppm/K response. We did a "kitchen verification" of 0C (ice bath) and 100C (boiling point); the measurements, 1000.7ohms@0C and 1387.5ohms@100C, were within the manufacturer's spec. [Note: tap water, not distilled water, was used.] The RTD was mounted in a 5/32" OD brass tube, with some heatsink grease to assist heat transfer.
 
+[[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/RTD_Kitchen_Cal.jpg | height=200px]]
+
 The thermistor and reference RTD, in their respective metal tubes, were inserted in the culture chamber tube, which contained about 45 ml of tap water. The water was heated from 24C ambient to 50C, with several pauses. During the pauses, when the temperature rate-of-change was small, corresponding measurements were made between thermistor ADC readings (reported via ROS) and RTD resistance (measured with a handheld multimeter).
+
+[[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/Thermistor_and_RTD.jpg | height=200px]]  [[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/Thermistor_Cal_Points.png | height=300px]]
 
 
 ### Direct test tube heating/cooling
