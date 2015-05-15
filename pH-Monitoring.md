@@ -6,7 +6,7 @@ Electronic immersion pH probes are available, but rather bulky for small culture
 
 ### pH indicator paper optrode
 
-[This paper](http://link.springer.com/article/10.1007%2FBF00321687#page-1) reports that Merck non-bleeding indicator strips survive autoclaving and can be read effectively with an LED reflectance probe. The paper describes an insertion probe designed to be installed through the wall of a fermentation chamber, which presents a strip of Merck paper to the medium and reads it with fiber optics.
+[This paper Zhu1992](http://link.springer.com/article/10.1007%2FBF00321687#page-1) reports that Merck non-bleeding indicator strips survive autoclaving and can be read effectively with an LED reflectance probe. The paper describes an insertion probe designed to be installed through the wall of a fermentation chamber, which presents a strip of Merck paper to the medium and reads it with fiber optics.
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/Optrode_Zhu_1992.jpg | height=400px]]
 
@@ -22,3 +22,5 @@ There is a wider-range [0.0-14.0 pH strip](https://www.emdmillipore.com/US/en/pr
 Experimentation will be required to determine the best wavelengths and optical geometry for sensing indicator strip color through the glass tube.
 
 A modulated-LED approach similar to the turbidity sensor may be appropriate.
+
+I'm not sure whether the pH strips are on a white paper substrate (in which case they will reflect directly) or whether they are transparent (in which case a piece of cellulose acetate filter paper can probably serve as a backup sheet). The Zhu paper cited above used a Teflon membrane backup, but that would be hard to glue in place.
