@@ -31,7 +31,7 @@ We are inspired by work at the University of Washington [Klavins Lab](https://de
 * [[MasterController]]
 * [[Stirring]]
 * [[TemperatureControl]]
-* [[pH monitoring]]
+* [[pH Monitoring]]
 * [[Mechanicals]]
 
 https://www.youtube.com/watch?v=LalxYDJORJc
