@@ -17,7 +17,7 @@ Whatever approach is implemented, we should characterize its accuracy under vary
 ### Calibration 10-May-2015
 This effort established calibration points for the Murata thermistor, in situ, as reported by the microcontroller.
 #### RTD calibration check
-We used a platinum RTD [Heraeus 32207704](http://www.mouser.com/ProductDetail/Heraeus-Sensor-Technology/32207704/?qs=MQgg6%252bVqoaPzD8bze3g5zw%3D%3D) as reference temperature sensor. These are rated as "F 0.3" accuracy, which is ±(0.3 + 0.005 |t|) C relative to a theoretical linear 3850ppm/K response. We did a "kitchen verification" of 0C (ice bath) and 100C (boiling point); the measurements, 1000.7ohms@0C and 1387.5ohms@100C, were within the manufacturer's spec. [Note: tap water, not distilled water, was used.] The RTD was mounted in a 5/32" OD brass tube, with some heatsink grease to assist heat transfer.
+We used a platinum RTD [Heraeus 32207704](http://www.mouser.com/ProductDetail/Heraeus-Sensor-Technology/32207704/?qs=MQgg6%252bVqoaPzD8bze3g5zw%3D%3D) as reference temperature sensor. These are rated as "F 0.3" accuracy, which is ±(0.3 + 0.005 |t|) C relative to a theoretical linear 3850ppm/K response. We did a "kitchen verification" of 0C (ice bath) and 100C (boiling point); the measurements, 1000.7ohms@0C and 1387.5ohms@100C, were within the manufacturer's spec. [Caveats: (1) tap water, not distilled water, was used; (2) boiling temperature was not corrected for altitude/barometric pressure.] The RTD was mounted in a 5/32" OD brass tube, with some heatsink grease to assist heat transfer.
 
 [[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/RTD_Kitchen_Cal.jpg | height=200px]]
 #### Thermistor calibration
