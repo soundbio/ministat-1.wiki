@@ -2,7 +2,7 @@
 
 In many cases it is desirable to monitor pH in the culture medium, or to use feedback to control it.
 
-Electronic immersion pH probes are available, but rather bulky for small culture tubes, delicate, and expensive. An alternative based on optical sensing of indicator dyes (pH optrode) is preferable.
+Electronic immersion pH probes are available, but are delicate, rather bulky for small culture tubes, and expensive. An alternative based on optical sensing of indicator dyes (pH optrode) is preferable.
 
 ### pH indicator paper optrode
 
