@@ -5,7 +5,7 @@
 Using http://www.cypress.com/?rID=92146 $4 prototyping kit to start.
 [[http://www.cypress.com/fckimages/myresources/CY8CKit-049_sm(1).jpg]]
 
-PSoC configuration as of [7-Feb-2015](https://github.com/hivebio/ministat-1/commit/d1fe8b43c2868db74993091337ab0274ac9e483b)
+PSoC configuration as of [13-May-2015](https://github.com/hivebio/ministat-1/commit/72a00a1fce2d7fd1518b14edddf5545132604f3e)
 
 [[https://github.com/hivebio/ministat-1/blob/master/Docs/Images/ministat1_snap.png]]
 
