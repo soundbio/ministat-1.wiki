@@ -15,6 +15,8 @@ Although the concept presented by Zhu et al. is very attractive, in the context 
 *the optprobe is installed through the wall of the fermentation chamber, which means that every chamber in a multiplexed system will need to be fitted with one probe each in such a way as to guarantee a non-leaky fit
 *the split glass optic fiber is a rather expensive component of the optrode design, and may prohibitive given our constraints on multiplexed, cheap design.  
 
+Instead, we have developed an alternative concept for an optrode building on the design of Zhu et al. We intend to replace the bifurcated glass optic fiber with two cheaper, straigth glass optic fiber 
+
 #### Sensing strip
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/pHstrips.jpg | height=200px]]
