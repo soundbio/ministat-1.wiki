@@ -10,6 +10,11 @@ Electronic immersion pH probes are available, but are delicate, rather bulky for
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/Optrode_Zhu_1992.jpg | height=400px]]
 
+Although the concept presented by Zhu et al. is very attractive, in the context of the ministat it suffers from some limitations:
+*Zhu's design is rather bulky (see scale on reproduced drawing)
+*the optprobe is installed through the wall of the fermentation chamber, which means that every chamber in a multiplexed system will need to be fitted with one probe each in such a way as to guarantee a non-leaky fit
+*the split glass optic fiber is a rather expensive component of the optrode design, and may prohibitive given our constraints on multiplexed, cheap design.  
+
 #### Sensing strip
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/pHstrips.jpg | height=200px]]
