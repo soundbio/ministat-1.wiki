@@ -1,6 +1,6 @@
 ## pH (Acidity) Monitoring
 
-In many cases it is desirable to monitor pH in the culture medium, or to use feedback to control it.
+In many cases it is desirable to monitor pH in the culture medium, or to use feedback to control it. The main reason for this are (i) pH impacts considerably growth as well as metabolic routes being used by a growing or stationary organism, and (ii) industrially, it is sometimes very advantageous to have organism that can ferment at low pH or high pH, for instance lower than 4.0, as it provides a natural mean to reduce the risk of microbial contamination and because some of the valuable molecule produced by fermentation are organic acids or base  such as lactic acid, and therefore their overproduction requires an engineered organism able to sustain harsher pH conditions. Therefore, the ability of our ministat design to control the pH over the range 1-10 will enable us to construct and run evolution experiment aimed at evolving designer strains adapted to these conditions. 
 
 Electronic immersion pH probes are available, but are delicate, rather bulky for small culture tubes, and expensive. An alternative based on optical sensing of indicator dyes (pH optrode) is preferable.
 
