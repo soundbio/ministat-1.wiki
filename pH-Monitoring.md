@@ -1,6 +1,6 @@
 ## pH (Acidity) Monitoring
 
-In many cases it is desirable to monitor pH in the culture medium, or to use feedback to control it. The main reason for this are (i) pH impacts considerably growth as well as metabolic routes being used by a growing or stationary organism, and (ii) industrially, it is sometimes very advantageous to have organisms that can ferment at low pH or high pH, for instance lower than 4.0, as it provides a natural mean to reduce the risk of microbial contamination and because some of the valuable molecule produced by fermentation are organic acids or base  such as lactic acid, and therefore their overproduction requires an engineered organism able to sustain harsher pH conditions. Therefore, the ability of our ministat design to control the pH over the range 1-10 will enable us to construct and run evolution experiment aimed at evolving designer strains adapted to these conditions. 
+In many cases it is desirable to monitor pH in the culture medium, or to use feedback to control it. The main reason for this are (i) pH impacts considerably growth as well as metabolic routes being used by a growing or stationary organism, and (ii) industrially, it is sometimes very advantageous to have organisms that can ferment at low pH or high pH, for instance lower than 4.0, as it provides a natural mean to reduce the risk of microbial contamination and because some of the valuable molecules produced by fermentation are organic acids or bases  such as lactic acid, and therefore their overproduction requires an engineered organism able to sustain harsher pH conditions. Therefore, the ability of our ministat design to control the pH over the range 1-10 will enable us to construct and run evolution experiments aimed at evolving designer strains adapted to these conditions. 
 
 Electronic immersion pH probes are available, but are delicate, rather bulky for small culture tubes, and expensive. An alternative based on optical sensing of indicator dyes (pH optrode) is preferable.
 
@@ -11,9 +11,9 @@ Electronic immersion pH probes are available, but are delicate, rather bulky for
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/Optrode_Zhu_1992.jpg | height=400px]]
 
 Although the concept presented by Zhu et al. is very attractive, in the context of the ministat it suffers from some limitations:
-*Zhu's design is rather bulky (see scale on reproduced drawing)
-*the optprobe is installed through the wall of the fermentation chamber, which means that every chamber in a multiplexed system will need to be fitted with one probe each in such a way as to guarantee a non-leaky fit
-*the split glass optic fiber is a rather expensive component of the optrode design, and may prohibitive given our constraints on multiplexed, cheap design.  
+* Zhu's design is rather bulky (see scale on reproduced drawing)
+* the optprobe is installed through the wall of the fermentation chamber, which means that every chamber in a multiplexed system will need to be fitted with one probe each in such a way as to guarantee a non-leaky fit
+* the split glass optic fiber is a rather expensive component of the optrode design, and may prohibitive given our constraints on multiplexed, cheap design.  
 
 Instead, we have developed an alternative concept for an optrode building on the design of Zhu et al. We intend to replace the bifurcated glass optic fiber with two cheaper straight segments of autoclavable glass optic fiber 
 
