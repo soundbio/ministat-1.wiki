@@ -13,7 +13,7 @@ A reflective optical sensor such as [Fairchild QRD1114](https://www.fairchildsem
 
 ### Raspberry Pi pump control
 
-Testing 8-Dec-2015 with python code [[ https://github.com/hivebio/ministat-1/blob/master/raspberry-pi-2/SensorTest/cpump.py]]
+Testing 8-Dec-2015 with python code [cpump.py](https://github.com/hivebio/ministat-1/blob/master/raspberry-pi-2/SensorTest/cpump.py)
 
 [[ https://github.com/hivebio/ministat-1/raw/master/Docs/Images/RPiPumpInterface-1.png ]]
 [[ https://github.com/hivebio/ministat-1/raw/master/Docs/Images/steps.png | height = 240px ]]
