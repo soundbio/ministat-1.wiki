@@ -7,6 +7,15 @@ A reflective optical sensor such as [Fairchild QRD1114](https://www.fairchildsem
 [[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/pump_sensor.jpg | height = 300px ]]
 [[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/pump_sensor_hole.jpg | height = 300px ]]
 
+### PSoC4 pump control
+
+8-Feb-2015 [[ https://github.com/hivebio/ministat-1/commit/9f615c914e01c0bad94bef64b01e68ae9707245a ]]
+
+### Raspberry Pi pump control
+
+Testing ec-2015 with python code [[ https://github.com/hivebio/ministat-1/blob/master/raspberry-pi-2/SensorTest/cpump.py]]
+
+[[ https://github.com/hivebio/ministat-1/raw/master/Docs/Images/RPiPumpInterface-1.png ]]
 ### Components
 
 Tested components
