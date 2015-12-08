@@ -13,9 +13,11 @@ A reflective optical sensor such as [Fairchild QRD1114](https://www.fairchildsem
 
 ### Raspberry Pi pump control
 
-Testing ec-2015 with python code [[ https://github.com/hivebio/ministat-1/blob/master/raspberry-pi-2/SensorTest/cpump.py]]
+Testing 8-Dec-2015 with python code [[ https://github.com/hivebio/ministat-1/blob/master/raspberry-pi-2/SensorTest/cpump.py]]
 
 [[ https://github.com/hivebio/ministat-1/raw/master/Docs/Images/RPiPumpInterface-1.png ]]
+[[ https://github.com/hivebio/ministat-1/raw/master/Docs/Images/steps.png | height = 240px ]]
+
 ### Components
 
 Tested components
@@ -23,4 +25,5 @@ Tested components
  item | mfr P/N  |   |  |
  --- | --- |--- | ---
 Reflective photosensor | Fairchild QRD1114 | [Mouser 512-QRD1114](http://www.mouser.com/ProductDetail/Fairchild-Semiconductor/QRD1114/?qs=%252bB4HepoMqkBZ8%2F997UtAOw%3D%3D) | $1.49 ea 
+Quad darlington driver | ST Micro ULN2068B | [Mouser 511-ULN2068B](http://www.mouser.com/ProductDetail/STMicroelectronics/ULN2068B/?qs=FOlmdCx%252bAA1wPaLyx9Xj0g%3D%3D) | $2.69 ea 
 Peristaltic pump | [[PeristalticEbay]] |  | $11.00 ea
