@@ -82,5 +82,9 @@ Lensed photodiode 5mm | Osram SFH213 | [Digikey 475-1077](http://www.digikey.com
 480nm short-pass optical filter | Omega Optical 480 Short Pass for Epoxy Cure 24.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE): [Item](http://www.ebay.com/itm/311368018033) | $24.50 ea 
 510nm band-pass optical filter | Omega Optical 510DF10 11.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE): [Item](http://www.ebay.com/itm/311476846533) | $16.50 ea 
 
+Other components (most of these we have a few parts on hand)
 
-http://www.amazon.com/SEOH-ColorpHast-9590-3-Test-Strips/dp/B00THQIEA6/ref=sr_1_1?ie=UTF8&qid=1454968823&sr=8-1&keywords=ColorpHast+9590-3
+ item | mfr P/N  |   |  |
+ --- | --- |--- | ---
+pH test strips 0-14 | EMD Millipore ColorpHast-9590-3, pkg 100 strips | [Sci. Equip. of Houston ColorpHast-9590-3](http://www.amazon.com/SEOH-ColorpHast-9590-3-Test-Strips/dp/B00THQIEA6/ref=sr_1_1?ie=UTF8&qid=1454968823&sr=8-1&keywords=ColorpHast+9590-3) | $15.95 pk
+Autoclavable epoxy | Loctite Hysol M-31CL 50mL dual cartridge | [R.S. Hughes M31-CL](http://www.rshughes.com/p/Loctite-Hysol-M-31CL-30673-Clear-Two-Part-Medical-Device-Adhesive-Clear-50-Ml-Dual-Cartridge-Shore-Hardness-80-To-90-Shore-D-Tensile-Strength-8000-Psi/079340_30673/) | $16.71 ea
