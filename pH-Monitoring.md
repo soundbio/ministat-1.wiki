@@ -68,3 +68,17 @@ Experimentation will be required to determine the best wavelengths and optical g
 A modulated-LED approach similar to the turbidity sensor may be appropriate.
 
 I'm not sure whether the pH strips are on a white paper substrate (in which case they will reflect directly) or whether they are transparent (in which case a piece of cellulose acetate filter paper can probably serve as a backup sheet). The Zhu paper cited above used a Teflon membrane backup, but that would be hard to glue in place.
+
+### Components
+
+Tested components
+
+ item | mfr P/N  |   |  |
+ --- | --- |--- | ---
+Pyranine dye powder | D&C Green #8 Powder, 1 oz | [From Nature with Love](http://www.fromnaturewithlove.com/soap/product.asp?product_id=FDCGREEN8) | $19.45
+405nm LED | VCC VAOL-5GUV0T4 | [Digikey VAOL-5GUV0T4](http://www.digikey.com/product-detail/en/VAOL-5GUV0T4/VAOL-5GUV0T4-ND/4515708) | $0.96 ea 
+470nm LED | VCC VAOL-5LSBY4 | [Digikey VAOL-5GUV0T4](http://www.digikey.com/product-detail/en/VAOL-5LSBY4/VAOL-5LSBY4-ND/4515716) | $0.59 ea 
+480nm short-pass optical filter | Omega Optical 480 Short Pass for Epoxy Cure 24.5mm dia | [http://stores.ebay.com/BJOMEJAG-EBUYER-STORE](http://www.ebay.com/itm/311368018033) | $24.50 ea 
+510nm band-pass optical filter | Omega Optical 510DF10 11.5mm dia | [http://stores.ebay.com/BJOMEJAG-EBUYER-STORE](http://www.ebay.com/itm/311476846533) | $16.50 ea 
+
+
