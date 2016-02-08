@@ -83,3 +83,4 @@ Lensed photodiode 5mm | Osram SFH213 | [Digikey 475-1077](http://www.digikey.com
 510nm band-pass optical filter | Omega Optical 510DF10 11.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE): [Item](http://www.ebay.com/itm/311476846533) | $16.50 ea 
 
 
+http://www.amazon.com/SEOH-ColorpHast-9590-3-Test-Strips/dp/B00THQIEA6/ref=sr_1_1?ie=UTF8&qid=1454968823&sr=8-1&keywords=ColorpHast+9590-3
