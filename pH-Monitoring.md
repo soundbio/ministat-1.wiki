@@ -12,7 +12,7 @@ An electronic pH probe could be used for this purpose, but affordable pH probes 
 
 #### Pyranine sensor initial tests
 
-We are investigating sensing system based on the fluorescent-dye pyranine (known my many names, including HTPS and Drug & Cosmetic Green #8). This is available very inexpensively in ~80% purity as a commercial pigment. I have seen small quantities offered on line to hobby/artisan soapmakers.
+We are investigating sensing system based on the fluorescent-dye pyranine (known by many different names, including HTPS and Drug & Cosmetic Green #8). This is available very inexpensively in ~80% purity as a commercial pigment. I have seen small quantities offered on line to hobby/artisan soapmakers.
 
 Pyranine serves as a pH sensor by comparing the fluorescent response (at approx 515nm) at two different excitation wavelengths (e.g. 405nm and 450nm). If the excitation intensity is stable, the pH can be computed from the ratio of the two fluorescence measurements. [This 2001 paper by Aguedo et al](http://femsle.oxfordjournals.org/content/200/2/185) describes calibration and use of this system in a particular experiment.
 
@@ -24,11 +24,21 @@ In my experiment I used two LEDs: VCC VAOL-5GUV0T4, 405nm, and VAOL-5LSBY4, 470n
 
 There could be interference from the fact that the 470nm LED emission spreads out to the 515nm emission wavelength. Therefore I acquired a 480nm short-pass interference filter from [Omega Optical's "overstock" store on ebay](http://stores.ebay.com/OmegaFiltersEbuyer2) and placed it in front of the LED. I also acquired a 10nm FWHM bandpass filter centered on 515nm, from the same source, for placement in front of the photodiode.
 
-I did an initial test with the LEDs projecting through a test tube approx 13mm OD towards the photodiode. I modulated the LEDs, elluminating them alternately, and looked at the photodiode signal on an oscilloscope. This picture compares the response with houselhold vinegar (acid) and bicarbonate of soda (base). Exact pH values are unknown.
+I did an initial test with the LEDs projecting through a test tube approx 13mm OD towards the photodiode. I modulated the LEDs, illuminating them alternately, and looked at the photodiode signal on an oscilloscope. This picture compares the response with household vinegar (acid) and sodium bicarbonate (base). Exact pH values are unknown; plausible values are pH 2.4 (vinegar) and pH 8.4 (NaHCO3).
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/two-led-signal.jpg | height=300px]]
 
 [This short video](https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/two-leds.mp4) shows the alternating illumination (at a slowed-down rate).
+
+#### Pyranine sensor practical implementation
+
+While the initial tests show proof-of-concept, we need to come up with a practical way to utilize this sensing scheme.
+
+One proposal is to prepare a pyranine-loaded gel, by dissolving the dye in a hot agar solution and pouring out a 1mm or thinner gel layer into a petri dish. Probably a large number of gel plates would be prepared in advance. In use, a drop of effluent liquid will be dropped onto the gel, forming a patch a few mm in diameter. The LEDs can project through the resulting patch towards a fluorescence-detecting photodiode on the underside. Alternatively, a reflective system operating only from the underside might work.
+
+Each sample would be dropped on a fresh region of the agar plate. Calibration tests, using drops of calibrated pH buffer solutions, can be interspersed with effluent samples.
+
+This approach may be particularly suited to our lab, because we have access to an [OT.one](http://opentrons.com/). However an alternative automation system for unattended sampling and sensing could be constructed.
 
 ### pH indicator paper optrode _in situ_
 Some commercial products are available in this field, e.g. from [Ocean Optics](http://oceanoptics.com/product/reflect-ph-kit/).
