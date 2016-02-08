@@ -4,7 +4,18 @@ In many cases it is desirable to monitor pH in the culture medium, or to use fee
 
 Electronic immersion pH probes are available, but are delicate, rather bulky for small culture tubes, and expensive. An alternative based on optical sensing of indicator dyes (pH optrode) is preferable.
 
-### pH indicator paper optrode
+### effluent pH sensing
+
+Although real-time _in situ_ measurement is ideal, periodic sampling of the effluent can be a lower-cost alternative. In most growth applications, small amounts of media will be added on a regular basis, and a corresponding amount of effluent will be removed in order to maintain constant volume in the growth chamber. Depending on the experiment, some effluent may be retained for microbial analysis; the idea here is to regularly divert some effluent to a pH measurement system. A cost advantage of this approach is that a single pH measurement device can be shared among all active sample chambers.
+
+An electronic pH probe could be used for this purpose, but affordable pH probes may not be able to handle small (~100uL) samples, and tend to be a little finicky for long-term unattended operation.
+
+We are investigating sensing system based on the fluorescent-dye pyranine (known my many names, including HTPS and Drug & Cosmetic Green #8). This is available very inexpensively in ~80% purity as a commercial pigment. I have seen small quantities offered on line to hobby/artisan soapmakers.
+
+Pyranine serves as a pH sensor by comparing the fluorescent response (at approx 515nm) at two different excitation wavelengths (e.g. 405nm and 450nm). If the excitation intensity is stable, the pH can be computed from the ratio of the two fluorescence measurements. [This 2001 paper by Aguedo et al](http://femsle.oxfordjournals.org/content/200/2/185) describes calibration and use of this system in a particular experiment.
+
+### pH indicator paper optrode _in situ_
+Some commercial products are available in this field, e.g. from [Ocean Optics](http://oceanoptics.com/product/reflect-ph-kit/).
 
 [This paper Zhu1992](http://link.springer.com/article/10.1007%2FBF00321687#page-1) reports that Merck non-bleeding indicator strips survive autoclaving and can be read effectively with an LED reflectance probe. The paper describes an insertion probe designed to be installed through the wall of a fermentation chamber, which presents a strip of Merck paper to the medium and reads it with fiber optics.
 
@@ -20,6 +31,8 @@ Instead, we have developed an alternative concept for an optrode building on the
 #### Sensing strip
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/pHstrips.jpg | height=200px]]
+
+**Note: the method described in the paragraph below did not work** because the non-neutral epoxy adhesive immediately reacted with the pH-sensing dye and established a permanent color. Oh well.
 
 Instead of making an insertion probe, we will try gluing an [EMD-Millipore 109535](https://www.emdmillipore.com/US/en/product/pH-indicator-strips--pH-0---14--Universal-indicator,MDA_CHEM-109535#overview) 0-14.0 pH-strip to the inside of the culture tube with [Loctite M-31CL](http://www.rshughes.com/p/Loctite-Hysol-M-31CL-Clear-Two-Part-Epoxy-Adhesive-Clear-50-Ml-Dual-Cartridge-Shore-Hardness-80-To-90-Shore-D-Tensile-Strength-8000-Psi/079340_30673/) epoxy and reading through the glass. Henkel Loctite Tech Service has confirmed (Case #: 00202542) that M-31CL is comparable to the "LV" material tested in [this report](http://www.henkelna.com/us/content_data/99736_Engineering_Adhesives_for_Repeated_Sterilization.pdf) and found serviceable in repeated autoclaving.
 
