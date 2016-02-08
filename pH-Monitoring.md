@@ -20,7 +20,7 @@ In my experiment I used two LEDs: VCC VAOL-5GUV0T4, 405nm, and VAOL-5LSBY4, 470n
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/LEDs405-470.png | height=400px]]
 
-There could be interference from the fact that the 470nm LED emission spreads out to the 515nm detection wavelength. Therefore I acquired a 480nm short-pass interference filter from [Omega Optical's "overstock" store on ebay](http://stores.ebay.com/OmegaFiltersEbuyer2) and placed it in front of the LEDs. I also acquired a 10nm FWHM bandpass filter centered on 515nm, from the same source, for placement in front of the photodiode.
+There could be interference from the fact that the 470nm LED emission spreads out to the 515nm detection wavelength. Therefore I acquired a 480nm short-pass interference filter from [Omega Optical's "overstock" store on ebay](http://stores.ebay.com/OmegaFiltersEbuyer2) and placed it in front of the LEDs. I also acquired a 10nm FWHM bandpass filter centered on 510nm, from the same source, for placement in front of the photodiode.
 
 I did an initial test with the LEDs projecting through a test tube approx 13mm OD towards the photodiode. I modulated the LEDs, illuminating them alternately, and looked at the photodiode signal on an oscilloscope. This picture compares the response with household vinegar (acid) and sodium bicarbonate (base). Exact pH values are unknown; plausible values are pH 2.4 (vinegar) and pH 8.4 (NaHCO3).
 
