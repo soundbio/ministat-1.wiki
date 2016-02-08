@@ -79,7 +79,7 @@ Pyranine dye powder | D&C Green #8 Powder, 1 oz | [From Nature with Love](http:/
 405nm LED | VCC VAOL-5GUV0T4 | [Digikey VAOL-5GUV0T4](http://www.digikey.com/product-detail/en/VAOL-5GUV0T4/VAOL-5GUV0T4-ND/4515708) | $0.96 ea 
 470nm LED | VCC VAOL-5LSBY4 | [Digikey VAOL-5GUV0T4](http://www.digikey.com/product-detail/en/VAOL-5LSBY4/VAOL-5LSBY4-ND/4515716) | $0.59 ea 
 Lensed photodiode 5mm | Osram SFH213 | [Digikey 475-1077](http://www.digikey.com/product-detail/en/SFH%20213/475-1077-ND/607286) | $0.55 ea 
-480nm short-pass optical filter | Omega Optical 480 Short Pass for Epoxy Cure 24.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE) [Item](http://www.ebay.com/itm/311368018033) | $24.50 ea 
-510nm band-pass optical filter | Omega Optical 510DF10 11.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE) [Item](http://www.ebay.com/itm/311476846533) | $16.50 ea 
+480nm short-pass optical filter | Omega Optical 480 Short Pass for Epoxy Cure 24.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE): [Item](http://www.ebay.com/itm/311368018033) | $24.50 ea 
+510nm band-pass optical filter | Omega Optical 510DF10 11.5mm dia | [Omega overrun ebay store](http://stores.ebay.com/BJOMEJAG-EBUYER-STORE): [Item](http://www.ebay.com/itm/311476846533) | $16.50 ea 
 
 
