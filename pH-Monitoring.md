@@ -10,9 +10,17 @@ Although real-time _in situ_ measurement is ideal, periodic sampling of the effl
 
 An electronic pH probe could be used for this purpose, but affordable pH probes may not be able to handle small (~100uL) samples, and tend to be a little finicky for long-term unattended operation.
 
+#### Pyranine sensor initial tests
+
 We are investigating sensing system based on the fluorescent-dye pyranine (known my many names, including HTPS and Drug & Cosmetic Green #8). This is available very inexpensively in ~80% purity as a commercial pigment. I have seen small quantities offered on line to hobby/artisan soapmakers.
 
 Pyranine serves as a pH sensor by comparing the fluorescent response (at approx 515nm) at two different excitation wavelengths (e.g. 405nm and 450nm). If the excitation intensity is stable, the pH can be computed from the ratio of the two fluorescence measurements. [This 2001 paper by Aguedo et al](http://femsle.oxfordjournals.org/content/200/2/185) describes calibration and use of this system in a particular experiment.
+
+[[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/pHPyranine.png | height=600px]]
+
+Alternating illumination
+
+[[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/two-leds.mp4]]
 
 ### pH indicator paper optrode _in situ_
 Some commercial products are available in this field, e.g. from [Ocean Optics](http://oceanoptics.com/product/reflect-ph-kit/).
