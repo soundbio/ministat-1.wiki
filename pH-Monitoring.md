@@ -6,7 +6,7 @@ Electronic immersion pH probes are available, but are delicate, rather bulky for
 
 ### effluent pH sensing
 
-Although real-time _in situ_ measurement is ideal, periodic sampling of the effluent can be a lower-cost alternative. In most growth applications, small amounts of media will be added on a regular basis, and a corresponding amount of effluent will be removed in order to maintain constant volume in the growth chamber. Depending on the experiment, some effluent may be retained for microbial analysis; the idea here is to regularly divert some effluent to a pH measurement system. A cost advantage of this approach is that a single pH measurement device can be shared among all active sample chambers.
+Although real-time _in situ_ measurement (discussed further below) is ideal, periodic sampling of the effluent can be a lower-cost alternative. In most growth applications, small amounts of media will be added on a regular basis, and a corresponding amount of effluent will be removed in order to maintain constant volume in the growth chamber. Depending on the experiment, some effluent may be retained for microbial analysis; the idea here is to regularly divert some effluent to a pH measurement system. A cost advantage of this approach is that a single pH measurement device can be shared among all active sample chambers.
 
 An electronic pH probe could be used for this purpose, but affordable pH probes may not be able to handle small (~100uL) samples, and tend to be a little finicky for long-term unattended operation.
 
@@ -18,9 +18,17 @@ Pyranine serves as a pH sensor by comparing the fluorescent response (at approx 
 
 [[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/pHPyranine.png | height=600px]]
 
-Alternating illumination
+In my experiment I used two LEDs: VCC VAOL-5GUV0T4, 405nm, and VAOL-5LSBY4, 470nm, purchased from Digikey.
 
-[[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/two-leds.mp4]]
+[[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/LEDs405-470.png | height=400px]]
+
+There could be interference from the fact that the 470nm LED emission spreads out to the 515nm emission wavelength. Therefore I acquired a 480nm short-pass interference filter from [Omega Optical's "overstock" store on ebay](http://stores.ebay.com/OmegaFiltersEbuyer2) and placed it in front of the LED. I also acquired a 10nm FWHM bandpass filter centered on 515nm, from the same source, for placement in front of the photodiode.
+
+I did an initial test with the LEDs projecting through a test tube approx 13mm OD towards the photodiode. I modulated the LEDs, elluminating them alternately, and looked at the photodiode signal on an oscilloscope. This picture compares the response with houselhold vinegar (acid) and bicarbonate of soda (base). Exact pH values are unknown.
+
+[[https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/two-led-signal.jpg | height=300px]]
+
+[This short video](https://raw.githubusercontent.com/hivebio/ministat-1/master/Docs/Images/two-leds.mp4) shows the alternating illumination (at a slowed-down rate).
 
 ### pH indicator paper optrode _in situ_
 Some commercial products are available in this field, e.g. from [Ocean Optics](http://oceanoptics.com/product/reflect-ph-kit/).
