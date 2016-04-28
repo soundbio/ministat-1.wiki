@@ -56,5 +56,6 @@ The test tubes could be partially submerged in a stabilized water bath. This mig
  item | mfr P/N  |   |  |
  --- | --- |--- | ---
  Thermistor, 1.2mm dia, 10Kohm @ 25C |  Murata NXFT15XH103FA2B050 | [Mouser](http://www.mouser.com/ProductDetail/Murata-Electronics/NXFT15XH103FA2B050/?qs=MY6wChARw2zAaOVWXBjKxw%3D%3D) | $0.90 ea @ 1pc
+ Stainless steel tubing, 2mm dia (14 ga)| Small Parts h0083010t316who | [Amazon B000FN1R4K](http://www.amazon.com/Stainless-Steel-Hypodermic-Tubing-Length/dp/B000FN1R4K) | $10 (3ft length)
 Platinum RTD, 1Kohm@0C | Heraeus 32207704 | [Mouser](http://www.mouser.com/ProductDetail/Heraeus-Sensor-Technology/32207704/?qs=MQgg6%252bVqoaPzD8bze3g5zw%3D%3D) | $3.09ea @ 1pc
  Power Resistor, 25ohm 15W, TO-220 | Caddock MP915-250-1 | [Mouser](http://www.mouser.com/ProductDetail/Caddock/MP915-250-1/?qs=%2fha2pyFadug1D0IHX3u9%252bqMmB9zZenoVLs21DHTt9bcpu9c%2fO1DK7Q%3d%3d) | $3.24 ea @ 1pc
