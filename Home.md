@@ -1,5 +1,5 @@
 ## Welcome to the ministat-1 wiki
-...a project of the [HiveBio](http://hivebio.org/) community laboratory in Seattle, WA!
+...a project formerly of the [HiveBio](http://hivebio.org/) community laboratory in Seattle, WA. Now hosted by [SoundBio.org](http://sound.bio/).
 
 [[ https://github.com/hivebio/ministat-1/blob/master/Docs/Images/MinistatOverview.png | height=400px]]
 
