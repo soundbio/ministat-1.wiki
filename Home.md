@@ -1,7 +1,7 @@
 ## Welcome to the ministat-1 wiki
 ...a project formerly of the [HiveBio](http://hivebio.org/) community laboratory in Seattle, WA. Now hosted by [SoundBio.org](http://sound.bio/).
 
-[[ https://github.com/soundbio/ministat-1/blob/master/Docs/Images/Turbidistat.png | height=400px]]
+[[ https://github.com/soundbio/ministat-1/blob/master/Docs/Images/Turbidistat.png | height=450px]]
 
 ***
 ## Building our own open-source lab equipment
